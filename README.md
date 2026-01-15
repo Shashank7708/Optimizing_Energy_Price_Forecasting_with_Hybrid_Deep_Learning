@@ -1,0 +1,2 @@
+# Optimizing_Energy_Price_Forecasting_with_Hybrid_Deep_Learning
+The purpose of this study was to determine whether a hybrid deep learning model that combines Convolutional Neural Networks (CNN) and Bidirectional Long Short-Term Memory (BiLSTM) networks could estimate power prices more accurately than conventional sequence-based models like LSTM and GRU. This was accomplished by combining energy mix data.
